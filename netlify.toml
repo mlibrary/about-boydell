@@ -4,15 +4,137 @@
   functions = "netlify/functions"
   publish = "public"
 
-## redirects for ubiquity site pages to fulcrum site pages
 
+ [[redirects]]
+    from = "/media/Boydell_OtF_Essential_Info_Pack_Oct_2025_W2KzR2T.pdf"
+    to = "/assets/opening-the-future-essential-info-pack_2026.pdf"
+    status = 301
 
-  ## Uncomment to use this redirect for Single Page Applications like create-react-app.
-  ## Not needed for static site generators.
-  #[[redirects]]
-  #  from = "/*"
-  #  to = "/index.html"
-  #  status = 200
+ [[redirects]]
+    from = "/media/Boydell_OpeningtheFuture_flyer.pdf"
+    to = "/assets/boydell-otf-launch-flyer.pdf"
+    status = 301
+
+ [[redirects]]
+    from = "/media/OtF_guiding_principles_final_Nov_25.pdf"
+    to = "/assets/otf-guiding-principles_final-nov-25.pdf"
+    status = 301
+
+ [[redirects]]
+    from = "/media/django-summernote/2025-10-30/448b7697-d7a3-4da8-9a26-b04f1f641faf.png"
+    to = "/assets/opening-the-future-in-a-nutshell_2026.png"
+    status = 301
+
+ [[redirects]]
+    from = "/media/OtF_infographics_Boydell_Oct_2025.png"
+    to = "/assets/incremental-oa-infographic_2026.png"
+    status = 301
+
+ [[redirects]]
+    from = "/media/OtF_infographics_Boydell_Oct_20252.png"
+    to = "/assets/simple-tiered-structure_2026.png"
+    status = 301
+  
+ [[redirects]]
+    from = "/media/Medieval_History_Package_metadata_0941u3H.xlsx"
+    to = "/assets/Boydell_OtF_Medieval_History_Package_MS_Excel_list_of_titles.xlsx"
+    status = 301
+
+ [[redirects]]
+    from = "/media/Medieval_literature_package_title_list_Zqi2apm.xlsx"
+    to = "/assets/Boydell_OtF_Medieval_Literature_Package_MS_Excel_list_of_titles.xlsx"
+    status = 301
+
+ [[redirects]]
+    from = "/media/Music_package_title_list_zb8U5Oa.xlsx"
+    to = "/assets/Boydell_OtF_Music_Package_MS_Excel_list_of_titles.xlsx"
+    status = 301
+
+ [[redirects]]
+    from = "/media/performing_arts_package_title_list_vSQ4VxV.xlsx"
+    to = "/assets/Boydell_OTF_Performing_Arts_Package_MS_Excel_list_of_titles.xlsx"
+    status = 301
+
+ [[redirects]]
+    from = "/media/African_Politics_and_Economics_package_title_list_6CNaYot.xlsx"
+    to = "/assets/Boydell_OtF_African_Politics__Economics_Package_MS_Excel_list_of_titles.xlsx"
+    status = 301
+
+ [[redirects]]
+    from = "/media/medieval_world_combo_package_title_list_DZc7VVx_0Wo4tAw.xlsx"
+    to = "/assets/Boydell_OtF_Combined_Medieval_World_Package_MS_Excel_list_of_titles.xlsx"
+    status = 301
+
+ [[redirects]]
+    from = "/media/music_and_performance_combined_package_title_list_YnCZLAE_wA27i5Y.xlsx"
+    to = "/assets/Boydell_OtF_Combined_Music__Performance_Package_MS_Excel_list_of_titles.xlsx"
+    status = 301
+
+ [[redirects]]
+    from = "/media/BB_full_supporter_package_title_list_FMBgoNa.xlsx"
+    to = "/assets/Boydell_OtF_Combined_All_150_Books_Package_MS_Excel_list_of_titles.xlsx"
+    status = 301
+
+ [[redirects]]
+    from = "/authors"
+    to = "/author-faq"
+    status = 301
+
+ [[redirects]]
+    from = "/forthcoming"
+    to = "/oa-progress"
+    status = 301
+ 
+ [[redirects]]
+    from = "/for_libraries"
+    to = "/for-libraries"
+    status = 301
+
+ [[redirects]]
+    from = "/packages/25/"
+    to = "/packages/medieval-history/"
+    status = 301
+
+ [[redirects]]
+    from = "/packages/26/"
+    to = "/packages/medieval-literature/"
+    status = 301
+
+ [[redirects]]
+    from = "/packages/27/"
+    to = "/packages/music-collection/"
+    status = 301
+
+ [[redirects]]
+    from = "/packages/28/"
+    to = "/packages/performing-arts/"
+    status = 301
+
+ [[redirects]]
+    from = "/packages/29/"
+    to = "/packages/african-studies/"
+    status = 301
+
+ [[redirects]]
+    from = "/packages/33/"
+    to = "/packages/medieval-world/"
+    status = 301
+  
+ [[redirects]]
+    from = "/packages/34/"
+    to = "/packages/music-performance/"
+    status = 301
+
+ [[redirects]]
+    from = "/packages/31/"
+    to = "/packages/oa-supporter/"
+    status = 301
+
+ [[redirects]]
+    from = "/packages/32/"
+    to = "/packages/combined-backlist/"
+    status = 301
+
 
   ## (optional) Settings for Netlify Dev
   ## https://github.com/netlify/cli/blob/main/docs/netlify-dev.md#project-detection
