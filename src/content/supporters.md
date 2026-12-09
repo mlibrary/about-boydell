@@ -11,6 +11,7 @@ Boydell & Brewer is pleased to welcome our first subscribers. We're grateful to 
 <div class="beige-box supporters mt-5">
 
 * Johns Hopkins University
+* Leiden University 
 * Smith College
 * University of Chicago
 * University of Manchester
