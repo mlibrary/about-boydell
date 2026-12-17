@@ -46,7 +46,7 @@ Library and institutional members are banded according to their size, in line wi
   <td>$1015 / £705</td>
   <td>$1040 / £720</td>
 
-\    <td>$1070 / £740</td>
+   <td>$1070 / £740</td>
   </tr>
   <tr>
     <td>Doctoral Universities / CRKN Bands 10–13 / UK Large HEIs / Rest of World Large HEIs</td>
@@ -54,13 +54,13 @@ Library and institutional members are banded according to their size, in line wi
   <td>$1385 / £960</td>
   <td>$1420 / £985</td>
 
-\    <td>$1460 / £1010</td>
+   <td>$1460 / £1010</td>
    </tr> 
 </tbody>
 <tfoot></tfoot>
 </table>
 
-Due to rising publication costs, a 2.5-3% annual increase has been applied for annual payments. The slight annual rise in membership fees reflects rising inflation rates alongside rising production costs for publishers globally. This enables us to continue to use membership revenue solely to produce new OA monographs, moving towards an affordable, sustainable model for the future of academic publishing. And while the rises are approx. 3%, in real terms they are no more than a rise of around $20 to $90 a year.
+Due to rising publication costs, a 2.5 to 3% annual increase has been applied for annual payments. The slight annual rise in membership fees reflects rising inflation rates alongside rising production costs for publishers globally. This enables us to continue to use membership revenue solely to produce new OA monographs, moving towards an affordable, sustainable model for the future of academic publishing. And while the rises are approx. 3%, in real terms they are no more than a rise of around $20 to $90 a year.
 
 If you would like to prepay your entire 3 year subscription, please let us know. The 3 year prepayment option benefits from a fixed annual price with no price increase during the 3-year term.
 
