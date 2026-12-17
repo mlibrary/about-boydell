@@ -3,9 +3,16 @@ templateKey: package
 title: "African Studies: Politics & Economics"
 orderOnPage: 5
 cover: /assets/Subject_Package_Images_725x472_-_African_Politics.png
-description: This collection includes 30 ePub editions, covering African history, politics, economics, and diaspora studies.
-longDescription: |-
-  This collection includes 30 ePub editions, covering African history, politics, economics, and diaspora studies. James Currey, an imprint of Boydell & Brewer since 2008, has long been recognized as one of the leading publishers of academic books on Africa. Series include Eastern Africa, Western Africa and African Issues, as well as numerous single-authored books and edited collections. Also included in this collection are books from the University of Rochester Press Rochester Studies in African History and the Diaspora series.
+description: This collection includes 30 ePub editions, covering African
+  history, politics, economics, and diaspora studies.
+longDescription: This collection includes 30 ePub editions, covering African
+  history, politics, economics, and diaspora studies. James Currey, an imprint
+  of Boydell & Brewer since 2008, has long been recognized as one of the leading
+  publishers of academic books on Africa. Series include Eastern Africa, Western
+  Africa and African Issues, as well as numerous single-authored books and
+  edited collections. Also included in this collection are books from the
+  University of Rochester Press Rochester Studies in African History and the
+  Diaspora series.
 ---
 <div class="package-cta">
 <a class="btn btn-primary btn-lg" href="/contact">Sign up for this Package >></a>
@@ -22,27 +29,32 @@ Library and institutional members are banded according to their size, in line wi
   <tbody class="thead-dark">
   <tr>
     <th scope="col">Tier</th>
-     <th scope="col">2026</th>
-    <th scope="col">2027</th>
+     <th scope="col">2027</th>
     <th scope="col">2028</th>
+    <th scope="col">2029</th>
   </tr>
   <tr>
     <td>Associate’s Colleges / CRKN Bands 1–5 / UK Small HEIs / Rest of World Small HEIs</td>
-    <td>$750 / £520</td>
-  <td>$770 / £535</td>
+     <td>$770 / £535</td>
   <td>$790 / £550</td>
+
+ <td>$815 / £565</td>
   </tr>
   <tr>
     <td>Baccalaureate/Master’s Colleges &amp; Universities / CRKN Bands 6–9 / UK Medium-sized HEIs / Rest of World Medium-sized HEIs</td>
-     <td>$990 / £685</td>
+ 
   <td>$1015 / £705</td>
   <td>$1040 / £720</td>
+
+\    <td>$1070 / £740</td>
   </tr>
   <tr>
     <td>Doctoral Universities / CRKN Bands 10–13 / UK Large HEIs / Rest of World Large HEIs</td>
-     <td>$1350 / £935</td>
+
   <td>$1385 / £960</td>
   <td>$1420 / £985</td>
+
+\    <td>$1460 / £1010</td>
    </tr> 
 </tbody>
 <tfoot></tfoot>
@@ -52,4 +64,4 @@ Due to rising publication costs, a 2.5% annual increase has been applied for ann
 
 If you would like to prepay your entire 3 year subscription, please let us know. The 3 year prepayment option benefits from a fixed annual price with no price increase during the 3-year term.
 
-Sign up for libraries will be facilitated by Lyrasis soon. In the meantime you can pledge your support via our simple sign up form using the button below, or you can simply email them on **membersupport@lyrasis.org**. 
+Sign up for libraries will be facilitated by Lyrasis soon. In the meantime you can pledge your support via our simple sign up form using the button below, or you can simply email them on **membersupport@lyrasis.org**.
