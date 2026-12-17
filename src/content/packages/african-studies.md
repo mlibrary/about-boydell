@@ -64,4 +64,4 @@ Due to rising publication costs, a 2.5 to 3% annual increase has been applied fo
 
 If you would like to prepay your entire 3 year subscription, please let us know. The 3 year prepayment option benefits from a fixed annual price with no price increase during the 3-year term.
 
-Sign up for libraries will be facilitated by Lyrasis soon. In the meantime you can pledge your support via our simple sign up form using the button below, or you can simply email them on **csciservices@lyrasis.org**
+Sign up for libraries worldwide is facilitated by Lyrasis, a non-profit library organisation based in the USA. You can email them on **csciservices@lyrasis.org**
