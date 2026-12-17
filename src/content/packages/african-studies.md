@@ -22,7 +22,8 @@ longDescription: This collection includes 30 ePub editions, covering African
 <br/>
 <br/>
 
-Library and institutional members are banded according to their size, in line with the [Carnegie Classification](https://carnegieclassifications.acenet.edu/) and as recognised by Lyrasis. Based on this, our annual membership fees for a Single Package are:\
+Library and institutional members are banded according to their size, in line with the [Carnegie Classification](https://carnegieclassifications.acenet.edu/) and as recognised by Lyrasis. Based on this, our annual membership fees for a Single Package are:
+
 <table class="table table-striped table-bordered" id="Member_fees">
     <caption>Membership is for a minimum of three years. Shown in table are annual fees in USD (US Dollars, $) / GBP (Pound Sterling, £), excluding VAT.</caption>
   <tbody class="thead-dark">
